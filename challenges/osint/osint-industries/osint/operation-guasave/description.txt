@@ -1,0 +1,38 @@
+Rules
+
+    Passive OSINT only
+    No interaction with people, places, or accounts
+    No authentication or recovery attempts
+    Reasoning and analysis only
+
+Scenario
+
+On 20 November 2026, Mexican federal security forces launched an operation in Guasave, Sinaloa, targeting Fausto Isidro Meza Flores, alias "El Chapo Isidro", the alleged leader of the Cártel de Guasave.
+
+The operation triggered violent confrontations between federal forces and armed members of the criminal organization. Reports described military helicopters, heavy gunfire, burning vehicles, roadblocks and improvised armored vehicles known as monstruos.
+
+Amid the violence, a video recorded during a baseball game between Venados de Mazatlán and Algodoneros de Guasave surfaced online, capturing the moment gunfire disrupted the match and spectators reacted to the unfolding situation.
+
+The game was subsequently suspended, while residents were advised to remain indoors and avoid affected areas.
+
+Subsequent reporting indicated that El Chapo Isidro had been captured during the federal operation.
+Starting Material
+
+    Scenario + footage.mp4
+
+Challenge Objective
+
+Your task is to watch the provided video and identify :
+
+    The name of the baseball park where the match was being played.
+    The officially scheduled start time of the Venados de Mazatlán vs Algodoneros de Guasave match.
+
+Flag submission
+
+Submit the flag using the following format:
+
+OSINT{park_name_time}
+Example (not the answer):
+
+OSINT{Baseball_Park_8:45PM}
+

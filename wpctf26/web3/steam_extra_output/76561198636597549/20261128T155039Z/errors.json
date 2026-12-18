@@ -1,0 +1,9 @@
+{
+  "games/achievement_progress": {
+    "url": "https://api.steampowered.com/IPlayerService/GetAchievementsProgress/v1/",
+    "method": "POST",
+    "http_status": 401,
+    "ok": false,
+    "error": "http_error"
+  }
+}

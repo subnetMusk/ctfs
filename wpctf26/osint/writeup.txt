@@ -1,0 +1,72 @@
+**pagina statica
+
+
+
+profilo steam dal video:
+https://steamcommunity.com/profiles/76561199180844271
+ 
+amico del profilo precedente: 
+https://steamcommunity.com/profiles/76561198636398342 > WP_OhBBATriple
+
+
+---------------
+WP_OhBBATriple:
+
+https://r6.tracker.network/r6siege/profile/ubi/WP_OhBBATriple/overview
+
+---------
+Dall'immagine profilo di WP_OhBBATriple:
+
+https://steamcommunity.com/profiles/76561198018598171
+
+https://www.youtube.com/@Pixel-ateBytes
+
+pgw.yay@gmail.com
+
+
+-----------
+
+WP_ClutchOrKick:
+https://osint.ly/tools/ubisoft/results/6a6aa174-1267-42ba-b57c-4d91a500de5f
+
+ClutchOrKick_MH
+
+
+https://steamcommunity.com/profiles/76561198635937441
+
+https://logs.tf/4130038#76561198635937441
+
+360NoScopee	guys need help
+	Jax	what happened?
+Red 	360NoScopee	they stole my item :(
+	Jax	stole how? trade scam?
+Red 	360NoScopee	yeah, i accepted a trade and it was swapped at the last second
+	Jax	ouch, that sucks
+Red 	360NoScopee	how can i recover them?
+	Jax	do you have his name or profile link?
+Red 	360NoScopee	i only know its ID: 76561198636597549 I dont know if its possile to track him down :(
+	Jax	gl man, hope you find him
+
+https://steamcommunity.com/profiles/76561198636597549
+
+=========================
+key: <redacted>
+
+
+
+requests:
+https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v0002/?key=<redacted>
+{"response":{"players":[{"steamid":"76561198636398342","communityvisibilitystate":3,"profilestate":1,"personaname":"WP_OhBBATriple","profileurl":"https://steamcommunity.com/profiles/76561198636398342/","avatar":"https://avatars.steamstatic.com/a1270f84a04da56e4d5c0c24a6e21b2d8d48f7f8.jpg","avatarmedium":"https://avatars.steamstatic.com/a1270f84a04da56e4d5c0c24a6e21b2d8d48f7f8_medium.jpg","avatarfull":"https://avatars.steamstatic.com/a1270f84a04da56e4d5c0c24a6e21b2d8d48f7f8_full.jpg","avatarhash":"a1270f84a04da56e4d5c0c24a6e21b2d8d48f7f8","personastate":0,"primaryclanid":"103582791429521408","timecreated":1790259252,"personastateflags":0}]}}
+
+=========================
+
+
+----------------
+post challenge:
+
+bastava fare /allcomments sul profilo dell'accusato scammer
+
+https://steamcommunity.com/profiles/76561198636597549/allcomments > https://steamcommunity.com/profiles/76561198630411228/inventory/#440_2_ITEMID
+
+https://steamcommunity.com/profiles/76561198630411228 > guardare gli alias dell'account
+

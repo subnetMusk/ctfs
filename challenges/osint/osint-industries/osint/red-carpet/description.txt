@@ -1,0 +1,43 @@
+OSINT Challenge
+
+A video was recorded during a prestigious international gathering.
+Your mission is to identify the exact date of the video, the event it was recorded for, and the city where it took place.
+
+This challenge focuses on applying OSINT and contextual analysis techniques to interpret visual clues, event context, environmental details, and institutional activities.
+Context
+
+Investigators recovered a short video showing a formal gathering with security presence and international attendees.
+Several contextual clues can be observed in the footage, including the style of the venue, the organization of the event, and elements suggesting an international institutional meeting.
+
+Initial observations indicate:
+
+    The video was recorded during a major international event
+    The event is related to global law enforcement cooperation
+    The setting appears to be a large venue used for international conferences
+    The event took place in a well-known city that regularly hosts diplomatic and international meetings
+
+Your objective is to determine the exact date of the recording, the event during which the video was filmed, and the city where it occurred, using only the contextual clues provided.
+Mission
+
+Analyze the available information and identify:
+
+    The exact date of the video
+    The event during which the video was recorded
+    The city where the event took place
+
+Flag Format
+
+The flag must follow this exact format:
+
+OSINT{DATE_EVENT_CITY}
+
+Rules
+
+    All uppercase
+    No accents
+    Use underscores between words
+    Date format: DD_MONTH_YYYY
+
+Example
+
+OSINT{15_JULY_2022_WORLD_SECURITY_FORUM_GENEVA}

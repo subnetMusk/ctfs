@@ -1,0 +1,30 @@
+Rules
+
+    Passive OSINT only
+    No interaction with people, places, or accounts
+    No authentication or recovery attempts
+    Reasoning and analysis only
+
+Scenario
+
+On July 7, 2026, two explosions struck near the hotel where French President Emmanuel Macron had been staying during his official visit to Syria. The blasts occurred approximately 50 minutes after he had departed for meetings with Syrian President Ahmed al-Sharaa, injuring several people and triggering an immediate security response. Although the French delegation was unharmed and the visit continued as planned, the incident highlighted the persistent security challenges facing Syria. At the time of writing, no group had claimed responsibility, and authorities were continuing their investigation. Your mission: Identify the hotel name and the nearby park name.
+Starting Material
+
+    The cenario.
+    Several press articles that can be found online.
+
+Challenge Objective
+
+Your task is to identify :
+
+    The hotel name.
+    The nearby park name.
+
+Flag submission
+
+Submit the flag using the following format:
+
+OSINT{HotelName_ParkName}
+Example (not the answer):
+
+OSINT{King_Hotel_The_Green'_Park}

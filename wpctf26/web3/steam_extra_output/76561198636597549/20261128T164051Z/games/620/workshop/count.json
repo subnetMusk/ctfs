@@ -1,0 +1,9 @@
+{
+  "url": "https://api.steampowered.com/IPublishedFileService/GetUserFileCount/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {}
+  }
+}

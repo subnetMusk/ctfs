@@ -1,0 +1,32 @@
+Rules
+
+    Passive OSINT only
+    No interaction with people, places, or accounts
+    No authentication or recovery attempts
+    Reasoning and analysis only
+
+Scenario
+
+A sanctioned money exchange business known as Roshan Money Exchange, which operated in both Pakistan and Afghanistan, has a long and unusual history. According to UN and sanctions records, it was owned and operated by Ahmed Shah Noorzai Obaidullah and was identified as providing financial services to the Taliban, including transferring and storing funds connected with Taliban military operations and the Afghan narcotics trade.
+
+On the other hand, bizarrely, a UK limited company bearing the same name also existed. Even more curiously, the company's owner had a surname ending in “zai”, the same distinctive ending found in Noorzai.
+Starting Material
+
+    Sanctions page: https://www.opensanctions.org/entities/NK-SdneYytJbWTE2mKvtRRSBN/
+
+Challenge Objective
+
+Starting with the information provided:
+
+    Identify the date on which the company was incorporated.
+    The date on which it was dissolved.
+    The reason it was dissolved.
+
+Flag submission
+
+Submit the flag using the following format:
+
+OSINT{Incorporated_Date_Dissolved_Date_reason}
+Example (not the answer):
+
+OSINT{1_January_2010_2_November_2013_voluntary_strike-off}

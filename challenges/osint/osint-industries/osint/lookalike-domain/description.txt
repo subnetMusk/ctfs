@@ -1,0 +1,35 @@
+Rules
+
+    Passive OSINT only
+    No interaction with people, places, or accounts
+    No authentication or recovery attempts
+    Reasoning and analysis only
+
+Scenario
+
+During an ongoing investigation into a large scale phishing infrastructure, analysts identified a single email address repeatedly used to register malicious domains. Many of these domains have been linked to phishing campaigns targeting organizations across multiple countries.
+
+Interesting fact : Every domain registered using this email address "b2c@naver.com" lists the same registrant name, Park HyungJin, who is said to be based in South Korea.
+
+Further investigation shows that this email address has been associated with 116,908 domain registrations over the years, making it difficult to isolate all domains of interest.
+
+Additional information:
+
+The target domain is no longer actively used. It currently resolves to a parked page used for advertising revenue. Historical records remain accessible through publicly available OSINT sources.
+Starting Material
+
+    Email address : b2c@naver.com
+
+Challenge Objective
+
+Your task is to :
+
+    Determine which domain name was registered on July 10, 2009 using that specific email address.
+
+Flag submission
+
+Submit the flag using the following format:
+OSINT{domain}
+Example (not the answer):
+
+OSINT{notthisdomain.com}

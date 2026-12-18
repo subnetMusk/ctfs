@@ -1,0 +1,17 @@
+{
+  "url": "https://api.steampowered.com/IPlayerService/GetMiniprofileData/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {
+      "level": 0,
+      "persona_name": "WP_ClutchOrKick",
+      "avatar_hash": "e4eccdd97e684f32549e3205844e9b890426db6e",
+      "playtime": {
+        "playtime_2weeks": 0,
+        "playtime_forever": 0
+      }
+    }
+  }
+}

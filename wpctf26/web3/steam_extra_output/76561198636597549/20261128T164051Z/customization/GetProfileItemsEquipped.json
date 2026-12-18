@@ -1,0 +1,16 @@
+{
+  "url": "https://api.steampowered.com/IPlayerService/GetProfileItemsEquipped/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {
+      "profile_background": {},
+      "mini_profile_background": {},
+      "avatar_frame": {},
+      "animated_avatar": {},
+      "profile_modifier": {},
+      "steam_deck_keyboard_skin": {}
+    }
+  }
+}

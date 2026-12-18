@@ -1,0 +1,9 @@
+{
+  "url": "https://api.steampowered.com/IWishlistService/GetWishlist/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {}
+  }
+}

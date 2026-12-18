@@ -1,0 +1,14 @@
+{
+  "appid": 440,
+  "contextid": 2,
+  "status": "incomplete",
+  "error": {
+    "error": "HTTP request failed",
+    "http_status": 401
+  },
+  "pages": 0,
+  "total_inventory_count": null,
+  "retrieved_assets": 0,
+  "items": [],
+  "app_name": "Team Fortress 2"
+}

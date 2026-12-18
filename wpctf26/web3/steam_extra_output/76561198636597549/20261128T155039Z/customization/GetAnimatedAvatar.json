@@ -1,0 +1,11 @@
+{
+  "url": "https://api.steampowered.com/IPlayerService/GetAnimatedAvatar/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {
+      "avatar": {}
+    }
+  }
+}

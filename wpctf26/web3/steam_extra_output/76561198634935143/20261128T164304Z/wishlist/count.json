@@ -1,0 +1,11 @@
+{
+  "url": "https://api.steampowered.com/IWishlistService/GetWishlistItemCount/v1/",
+  "method": "GET",
+  "http_status": 200,
+  "ok": true,
+  "data": {
+    "response": {
+      "count": 0
+    }
+  }
+}
