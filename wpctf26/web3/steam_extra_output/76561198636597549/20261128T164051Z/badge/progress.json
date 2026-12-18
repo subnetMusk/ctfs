@@ -1,9 +1,0 @@
-{
-  "url": "https://api.steampowered.com/IPlayerService/GetCommunityBadgeProgress/v1/",
-  "method": "GET",
-  "http_status": 200,
-  "ok": true,
-  "data": {
-    "response": {}
-  }
-}
